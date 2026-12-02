@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#4a1225">
+  <meta name="description" content="31 días de nosotros, un diciembre para mi amor">
+  <title>31 días de nosotros · Para mi amor</title>
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/calendar.css">
+  <link rel="stylesheet" href="css/surprises.css">
+  <link rel="stylesheet" href="css/music-card.css">
+  <link rel="stylesheet" href="css/birthday.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/fonts.css">
+</head>
+<body>
+  <div class="sparkles" aria-hidden="true"></div>
+  <main id="app">
+    <section class="welcome" id="welcome">
+      <div class="welcome-card">
+        <p class="eyebrow">Un regalo para mi amor</p>
+        <h1>31 días<br><em>de nosotros</em></h1>
+        <p class="lead">Un diciembre, 31 pequeños motivos para recordarte cuánto te amo.</p>
+        <div class="wax-seal">A</div>
+        <p class="intro-copy">Tengo algo especial para ti. Preparé 31 pequeños detalles que quiero que descubras poco a poco. Cada uno guarda un pedacito de lo que siento por ti.</p>
+        <button class="primary-btn" id="start-btn">Comenzar nuestra historia <span>→</span></button>
+        <p class="fine-print">Una sorpresa por día · Diciembre 2026</p>
+      </div>
+    </section>
+    <section class="calendar-view" id="calendar-view" hidden>
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Para mi amor</p>
+          <h2>31 días <em>de nosotros</em></h2>
+        </div>
+        <button class="music-toggle" id="music-toggle" aria-label="Reproducir Duele de Jay Wheeler" aria-pressed="false">♫ <span>Un poquito de nosotros</span></button>
+      </header>
+      <div class="hero-copy">
+        <p class="eyebrow">Nuestro diciembre</p>
+        <h1>Pequeños detalles,<br><em>grandes recuerdos.</em></h1>
+        <p>Cada día tiene algo que quiero decirte. Vuelve cuando quieras a los días que ya abrimos.</p>
+        <div class="progress-wrap">
+          <div class="progress-label">
+            <span id="progress-text">0 de 31 descubiertos</span>
+            <span id="progress-percent">0%</span>
+          </div>
+          <div class="progress"><span id="progress-bar"></span></div>
+        </div>
+      </div>
+      <div class="calendar-grid" id="calendar-grid"></div>
+      <footer>Hecho con calma, intención y mucho amor para mi amor · <span>31 días de nosotros</span></footer>
+    </section>
+  </main>
+  <div class="modal-backdrop" id="modal" hidden>
+    <div class="modal" role="dialog" aria-modal="true">
+      <button class="close-modal" id="close-modal" aria-label="Cerrar">×</button>
+      <div id="surprise-content"></div>
+    </div>
+  </div>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
